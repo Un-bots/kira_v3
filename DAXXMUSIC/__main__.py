@@ -14,7 +14,13 @@ from DAXXMUSIC.misc import sudo
 from DAXXMUSIC.plugins import ALL_MODULES
 from DAXXMUSIC.utils.database import get_banned_users, get_gbanned
 from config import BANNED_USERS
+from pyrogram import filters
+from pyrogram.handlers import MessageHandler
 
+async def _debug(client, message):
+    LOGGER("DEBUG").info(f"Got message: {message.text}")
+
+app.add_handler(MessageHandler(_debug, filters.all), group=-1)
 
 class _Health(BaseHTTPRequestHandler):
     def do_GET(self):
