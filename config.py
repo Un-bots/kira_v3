@@ -65,7 +65,7 @@ TMDB_API_KEY = getenv("TMDB_API_KEY", None)
 # Auto-update from a git repo is OFF unless you set UPSTREAM_REPO yourself.
 # (Before, it defaulted to a third-party repo and could overwrite your code.)
 UPSTREAM_REPO = getenv("UPSTREAM_REPO", "https://github.com/Un-bots/kira_v3")
-UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "Master")
+UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "Main")
 GIT_TOKEN = getenv("GIT_TOKEN", None)
 
 # ================= SUPPORT =================
