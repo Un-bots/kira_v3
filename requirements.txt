@@ -15,7 +15,7 @@ youtube-search-python
 ffmpeg-python
 pydub
 hachoir
-pillow==9.5.0
+pillow==13.0.0
 opencv-python-headless
 spotipy
 gTTS
