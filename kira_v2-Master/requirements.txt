@@ -1,0 +1,66 @@
+# ===== TELEGRAM CORE =====
+pyrogram==2.0.106
+tgcrypto
+
+# ===== VOICE CALLS =====
+# The code uses the classic py-tgcalls API (AudioPiped, join_group_call, StreamType).
+# Do NOT use "pytgcalls==3.x": it has a different API and the bot would not start.
+# py-tgcalls 0.9.x also needs Node.js at runtime (the Dockerfile already has it).
+py-tgcalls==0.9.7
+
+# ===== YOUTUBE / MEDIA =====
+yt-dlp
+youtube-search
+youtube-search-python
+ffmpeg-python
+pydub
+hachoir
+pillow==9.5.0
+opencv-python-headless
+spotipy
+gTTS
+
+# ===== NETWORK / ASYNC =====
+aiohttp
+aiofiles
+requests
+cloudscraper
+httpx==0.25.2
+
+# ===== DATABASE / SYSTEM =====
+motor
+pymongo
+psutil
+numpy
+dnspython
+python-dotenv
+pyyaml==6.0.1
+heroku3
+
+# ===== MANAGEMENT / UTILITIES =====
+apscheduler
+telegraph
+unidecode
+wget
+gitpython
+speedtest-cli
+python-whois
+beautifulsoup4
+faker
+pycountry
+qrcode
+pyfiglet
+feedparser
+img2pdf
+pycryptodome
+future==0.18.3
+pytz
+emojis
+gpytranslate
+pykeyboard
+lexica-api
+search-engine-parser
+
+# ===== PROJECT-SPECIFIC =====
+daxxhub
+SafoneAPI
