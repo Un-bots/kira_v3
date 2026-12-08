@@ -77,9 +77,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          # Keep existing workflow files unchanged
-          git restore --source=HEAD -- .github/
+          git add -A -- . ':!.github/workflows/**'
 
-          git add -A
           git diff --cached --quiet || git commit -m "Move project files to root"
           git push
