@@ -25,7 +25,7 @@ aiohttp
 aiofiles
 requests
 cloudscraper
-httpx==0.25.2
+httpx==0.29.0
 
 # ===== DATABASE / SYSTEM =====
 motor
