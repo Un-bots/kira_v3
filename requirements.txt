@@ -34,7 +34,7 @@ psutil
 numpy
 dnspython
 python-dotenv
-pyyaml==6.0.1
+pyyaml==6.0.4
 heroku3
 
 # ===== MANAGEMENT / UTILITIES =====
