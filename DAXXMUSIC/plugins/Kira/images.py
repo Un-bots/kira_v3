@@ -3,9 +3,10 @@ import random
 from bs4 import BeautifulSoup
 from pyrogram import filters
 from pyrogram.types import Message, InputMediaPhoto
+from DAXXMUSIC import app
 
 
-@filters.command("img")
+@app.on_message(filters.command("img"))
 async def image_search(_, message: Message):
     if len(message.command) < 2:
         return await message.reply_text("🖼️ Usage: /img Pm modi")
