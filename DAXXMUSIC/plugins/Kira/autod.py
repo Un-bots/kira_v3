@@ -79,7 +79,7 @@ async def autodownload_toggle(client, message: Message):
 
 
 # ================= AUTO DOWNLOADER =================
-@app.on_message(filters.text & ~filters.edited)
+@app.on_message(filters.text)
 async def auto_downloader(client, message: Message):
     if not message.text or not message.from_user:
         return
