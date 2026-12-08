@@ -6,7 +6,7 @@ tgcrypto
 # The code uses the classic py-tgcalls API (AudioPiped, join_group_call, StreamType).
 # Do NOT use "pytgcalls==3.x": it has a different API and the bot would not start.
 # py-tgcalls 0.9.x also needs Node.js at runtime (the Dockerfile already has it).
-py-tgcalls==0.9.7
+py-tgcalls==3.0.1
 
 # ===== YOUTUBE / MEDIA =====
 yt-dlp
