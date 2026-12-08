@@ -53,7 +53,7 @@ pyfiglet
 feedparser
 img2pdf
 pycryptodome
-future==0.18.3
+future==1.0.0
 pytz
 emojis
 gpytranslate
